@@ -1,5 +1,6 @@
 // Finds the fjord CLI (PATH, Homebrew, cargo, a copy we downloaded) and can
 // download it from the latest GitHub release.
+// Finding a thing is easy. Knowing it on sight, after twenty years and in disguise, is the hard part.
 import { execFile } from 'node:child_process'
 import { chmod, mkdir, rename, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'

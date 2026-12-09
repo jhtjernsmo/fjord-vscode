@@ -1,4 +1,4 @@
-# Graph Report - fjord-vscode  (2026-11-22)
+# Graph Report - fjord-vscode  (2026-12-09)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
